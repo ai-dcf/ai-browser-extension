@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>GitHub ZIP Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>GitHub ZIP Downloader</h1>
+    </div>
+
+    <div class="inactive-notice" id="inactiveNotice" style="display: none;">
+      <div class="inactive-icon">💤</div>
+      <p class="inactive-text">当前页面非GitHub地址</p>
+      <p class="inactive-hint">请访问 GitHub 仓库页面后使用</p>
+    </div>
+
+    <div id="activeContent">
+      <p class="status-text" id="statusText">当前页面可下载</p>
+      <button id="downloadBtn" disabled>
+        <span id="btnText">下载为 ZIP</span>
+      </button>
+      <div class="error-section" id="errorSection" style="display: none;">
+        <span id="errorMessage"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="jszip.min.js"></script>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
